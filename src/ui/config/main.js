@@ -17,7 +17,7 @@ class Config extends LitElement {
       display: flex;
       flex-direction: column;
       height: 100%;
-      background-color: #232428;
+      background-color: #0f172a;
     }
 
     ncrs-tab-group::part(tabs) {
@@ -34,7 +34,7 @@ class Config extends LitElement {
     ncrs-tab-group::part(buttons) {
       display: flex;
       gap: 0.25rem;
-      background-color: #131315;
+      background-color: #020617;
       padding-top: 0.25rem;
     }
 
@@ -54,9 +54,9 @@ class Config extends LitElement {
       border-top-right-radius: 0.25rem;
       border-width: 0px;
       border-top-width: 2px;
-      border-color: #232428;
+      border-color: #0f172a;
       border-style: solid;
-      background-color: #232428;
+      background-color: #1e293b;
     }
 
     ncrs-tab-group::part(button):hover {
@@ -66,12 +66,12 @@ class Config extends LitElement {
     ncrs-tab-group::part(button selected),
     ncrs-tab-group::part(button):active,
     ncrs-tab-group::part(button):focus {
-      border-color: #313436;
+      border-color: #334155;
     }
 
     ncrs-tab-group::part(button selected) {
       margin-top: 0px;
-      background-color: #1a1a1a;
+      background-color: #0f172a;
       font-weight: bold;
     }
   `
@@ -106,7 +106,7 @@ class Config extends LitElement {
     tabs.registerTab(t.layers);
     tabs.registerTab(t.import);
     tabs.registerTab(t.export);
-    tabs.registerTab(t.settings);
+    // tabs.registerTab(t.settings);
 
     tabs.addEventListener("select", event => {
       const tabName = Object.keys(t).find(key => t[key] === event.detail);

@@ -16,7 +16,7 @@ class SettingsTab extends Tab {
         flex-direction: column;
         flex-basis: 0;
         padding: 0.5rem;
-        background-color: #1A1A1A;
+        background-color: #0f172a;
       }
 
       h2 {
@@ -35,7 +35,7 @@ class SettingsTab extends Tab {
 
       hr {
         width: 100%;
-        border-color: #494C4E;
+        border-color: rgba(30, 41, 59, 0.4);
         margin-bottom: 0.75rem;
         box-sizing: border-box;
       }
@@ -50,7 +50,7 @@ class SettingsTab extends Tab {
         appearance: none;
         width: 100%;
         height: 24px;
-        background-image: linear-gradient(to top, #1a1a1a, #131315);
+        background-image: linear-gradient(to top, #0f172a, #020617);
         border-radius: 5px;
         box-shadow: #313436ee 0px 0px 0px 1px inset, #0f0f11 0px 3px 6px 1px inset;
         outline: none;
@@ -61,8 +61,8 @@ class SettingsTab extends Tab {
         appearance: none;
         width: 21px;
         height: 19px;
-        background-image: linear-gradient(to top, #24272a, #313436);
-        box-shadow: #3d4042 0px 0px 0px 1px inset, #191a1c 0px 1px 3px, #1f2226 0px 4px, rgba(0, 0, 0, 0.2) 0px 4px 3px;
+        background-color: #0f172a;
+        box-shadow: #3d4042 0px 0px 0px 1px inset, #191a1c 0px 1px 3px;
         border: none;
         border-radius:5px;
         cursor: pointer;
@@ -72,7 +72,7 @@ class SettingsTab extends Tab {
         transform: translate(0,-2px);
         width: 21px;
         height: 19px;
-        background-image: linear-gradient(to top, #24272a, #313436);
+        background-color: #0f172a;
         box-shadow: rgb(80, 82, 84) 0px 0px 0px 1px inset, rgb(25, 26, 28) 0px 0px 3px, rgb(39, 42, 45) 0px 4px, rgba(0, 0, 0, 0.2) 0px 4px 3px;
         border: none;
         border-radius:5px;

@@ -11,7 +11,7 @@ class BaseToolConfig extends LitElement {
 
     h2 {
       text-align: center;
-      font-size: small;
+      font-size: medium;
       font-weight: normal;
       margin-top: 0px;
     }
@@ -28,8 +28,8 @@ class BaseToolConfig extends LitElement {
 
     .title {
       padding: 0px;
-      font-size: x-small;
-      margin: 0px;
+      font-size: small;
+      margin: .25em 0px;
     }
 
     .description {

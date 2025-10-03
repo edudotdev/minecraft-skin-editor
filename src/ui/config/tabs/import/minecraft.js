@@ -17,12 +17,13 @@ class MinecraftImport extends LitElement {
       margin-bottom: 0.25rem;
       box-sizing: border-box;
       color: white;
-      background-color: #131315;
+      background-color: #020617;
       border-style: solid;
       border-width: 0px;
       border-radius: 4px;
-      box-shadow: 0 0 0 2px #313436;
-      padding-left: 0.25rem;
+      box-shadow: 0 0 0 2px #1e293b inset;
+      padding: 0.75rem;
+      outline: none;
     }
 
     ncrs-button {
@@ -30,26 +31,22 @@ class MinecraftImport extends LitElement {
       text-align: center;
       font-size: large;
       font-weight: bold;
+      box-shadow: none;
+      border: none;
+    }
+    ncrs-button::part(button):hover {
+      background-color:rgb(27, 200, 27);
     }
 
     ncrs-button::part(button) {
-      padding-top: 0.25rem;
-      padding-bottom: 0.25rem;
-    }
-
-    ncrs-button:after {
-      --height: 10px;
-      content: "";
-      width: 0;
-      height: 0;
-      border-left: var(--height) solid transparent;
-      border-right: var(--height) solid transparent;
-      border-top: var(--height) solid #131315;
-      position: absolute;
-      z-index: 99;
-      left: 50%;
-      top: -5px;
-      margin-left: calc(var(--height) * -1);
+      padding-top: 0.75rem;
+      padding-bottom: 0.75rem;
+      background-color: #00AA00;
+      box-shadow: none;
+      border: none;
+      color: #1e293b;
+      font-weight: bold;
+      transition: background-color .3s ease;
     }
   `
 
@@ -66,7 +63,7 @@ class MinecraftImport extends LitElement {
       <form @submit=${this._formSubmit}>
         ${this.input}
         <ncrs-button ?disabled=${this._processing} @click=${this._buttonSubmit}>
-          ${this._processing ? "Processing..." : "Import Skin from Minecraft" }
+          ${this._processing ? "Processing..." : "Import Skin by Username" }
         </ncrs-button>
       </form>
     `;
@@ -75,7 +72,7 @@ class MinecraftImport extends LitElement {
   _createInput() {
     const input = document.createElement("input");
     input.type = "text";
-    input.placeholder = "Steve";
+    input.placeholder = "type some username here...";
 
     return input;
   }

@@ -33,7 +33,7 @@ class QuickSearch extends LitElement {
       font-size: medium;
       box-sizing: border-box;
       color: white;
-      background-color: #131315;
+      background-color: #020617;
       border-style: solid;
       border-width: 0px;
       border-radius: 4px;
@@ -99,7 +99,7 @@ class QuickSearch extends LitElement {
       width: 100%;
       font-size: small;
       color: white;
-      background-color: #131315;
+      background-color: #020617;
       border-style: solid;
       border-width: 0px;
       border-radius: 4px;

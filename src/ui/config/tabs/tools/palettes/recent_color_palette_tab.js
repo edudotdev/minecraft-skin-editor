@@ -37,7 +37,7 @@ class RecentColorPaletteTab extends Tab {
 
       #palette-select, #columns {
         color-scheme: dark;
-        background-color: #232428;
+        background-color: #1e293b;
         border: none;
         border-radius: 0.25rem;
         color: white;
@@ -54,7 +54,7 @@ class RecentColorPaletteTab extends Tab {
         height: 78px;
         overflow: auto;
         padding-right: 2px;
-        scrollbar-color: #3d4042 #1a1a1a;
+        scrollbar-color: #3d4042 #0f172a;
         scrollbar-width: thin;
       }
 

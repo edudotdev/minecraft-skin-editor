@@ -6,7 +6,7 @@ class Button extends LitElement {
       --text-color: white;
       --text-color-hover: #ccc;
       --text-color-pressed: #aaa;
-      --text-color-active: #55b2ff;
+      --text-color-active: #6366f1;
       --text-color-disabled: #565758;
       display: block;
     }
@@ -21,8 +21,8 @@ class Button extends LitElement {
       border-radius: 0.25rem;
       border-width: 1px;
       border-color: rgb(35, 36, 40) rgb(35, 36, 40) rgb(30, 35, 38);
-      background-image: linear-gradient(to top, #24272a, #313436);
-      box-shadow: #3d4042 0px 0px 0px 1px inset, #191a1c 0px 1px 3px, #1f2226 0px 4px, rgba(0, 0, 0, 0.2) 0px 4px 3px;
+      background-color: #0f172a;
+      box-shadow: #1e293b 0px 0px 0px 1px inset;
       box-sizing: border-box;
 
       margin-bottom: 0.375rem;
@@ -31,21 +31,19 @@ class Button extends LitElement {
 
     button:not(:disabled):hover {
       --text-color: var(--text-color-hover);
-      box-shadow: #505254 0px 0px 0px 1px inset, #191a1c 0px 0px 3px, #272a2d 0px 4px, rgba(0, 0, 0, 0.2) 0px 4px 3px;
+      box-shadow: #334155 0px 0px 0px 1px inset;
     }
 
     button:active:not(:disabled) {
       --text-color: var(--text-color-pressed);
-      background-image: linear-gradient(to top, rgb(49, 52, 54), rgb(36, 39, 42));
+      background-color: #334155;
       margin-top: 0.125rem;
       margin-bottom: 0.25rem;
     }
 
     :host([active]) button {
       --text-color: var(--text-color-active);
-      background-image: linear-gradient(to top, rgb(49, 52, 54), rgb(36, 39, 42));
-      margin-top: 0.125rem;
-      margin-bottom: 0.25rem;
+      background-color: #1e293b;
     }
 
     button:focus-visible {
@@ -54,8 +52,8 @@ class Button extends LitElement {
 
     button:disabled {
       --text-color: var(--text-color-disabled);
-      background-image: linear-gradient(to top, #222427, #2a2d2f);
-      box-shadow: #1c1e1f  0px 0px 0px 1px inset, #191a1c 0px 1px 3px, rgba(0, 0, 0, 0.2) 0px 4px 3px;
+      background-color:rgba(15, 23, 42, 0.3);
+      box-shadow:rgba(30, 41, 59, 0.48)  0px 0px 0px 1px inset;
       cursor: initial
     }
   `

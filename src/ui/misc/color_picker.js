@@ -140,11 +140,11 @@ class ColorPicker extends LitElement {
     #text-input {
       color: white;
       text-align: center;
-      background-color: #131315;
+      background-color: #020617;
       border-style: solid;
       border-width: 2px;
       border-radius: 6px;
-      border-color: #313436;
+      border-color: #1e293b;
       box-shadow: none;
     }
 

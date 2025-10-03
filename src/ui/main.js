@@ -38,6 +38,9 @@ class UI extends LitElement {
       width: 100%;
       height: 100%;
       position: relative;
+      border: 2px solid #1e293b;
+      overflow: hidden;
+      border-radius: 10px;
     }
 
     .warning {
@@ -119,7 +122,7 @@ class UI extends LitElement {
       justify-content: center;
       padding: 0.5rem;
       gap: 0.5rem;
-      background-color: rgb(19, 19, 21);
+      background-color: #020617;
     }
 
     #history button {
@@ -237,7 +240,7 @@ class UI extends LitElement {
     
     #color-check {
       color: white;
-      background-color: #1A1A1A;
+      background-color: #0f172a;
       padding: 1rem;
       border-radius: 0.25rem;
       max-width: 32rem;

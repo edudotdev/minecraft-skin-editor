@@ -10,6 +10,7 @@ export default defineConfig({
       entry: resolve(__dirname, "src/main.js"),
       name: "ncrs-editor",
       fileName: "ncrs-editor",
-    }
+    },
+    assetsInlineLimit: Infinity, // 👈 aquí forzamos que todos los assets se inlinen
   }
 })

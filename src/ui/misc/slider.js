@@ -55,7 +55,7 @@ class Slider extends LitElement {
       overflow-y: hidden;
       color: white;
       text-align: center;
-      background-color: #131315;
+      background-color: #020617;
       border-style: solid;
       border-width: 0px;
       border-radius: 4px;

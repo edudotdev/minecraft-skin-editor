@@ -35,7 +35,7 @@ class PenToolConfig extends BaseToolConfig {
   render() {
     return html`
       <div id="main">
-        <h2>Brush Tool</h2>
+        <h2 style="color:white;">Brush Tool</h2>
         <div class="group">
           <div>
             <p class="title">Size</p>

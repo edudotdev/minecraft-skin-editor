@@ -25,9 +25,11 @@ class Gallery extends LitElement {
 
       display: grid;
       grid-template-columns: 2fr 8fr;
-      background-color: rgba(35, 36, 40, 0.75);
+      background-color: rgba(37, 40, 35, 0.75);
 
       pointer-events: all;
+
+      border: 2px solid #020617;
     }
 
     #filters {

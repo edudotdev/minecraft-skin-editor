@@ -20,7 +20,7 @@ class LayersTab extends Tab {
       }
 
       #container {
-        background-color: #1a1a1a;
+        background-color: #0f172a;
         padding: 0.25rem;
         box-sizing: border-box;
       }
@@ -40,7 +40,7 @@ class LayersTab extends Tab {
       }
 
       #sliders label {
-        font-size: x-small;
+        font-size: small;
         color: rgb(134 137 139);
       }
 
@@ -90,6 +90,7 @@ class LayersTab extends Tab {
         display: flex;
         justify-content: center;
         gap: 0.25rem;
+        padding: 0 0.25rem;
       }
 
       #filter-buttons ncrs-button {
@@ -101,7 +102,7 @@ class LayersTab extends Tab {
       }
 
       ncrs-button::part(button) {
-        padding: 0.25rem;
+        padding: 0.5rem;
       }
 
       #header {
@@ -168,7 +169,7 @@ class LayersTab extends Tab {
 
       hr {
         width: 100%;
-        border-color: rgb(73, 76, 78);
+        border-color: rgba(30, 41, 59, 0.4);
         margin-bottom: 0.75rem;
         box-sizing: border-box;
       }

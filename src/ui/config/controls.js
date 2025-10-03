@@ -20,16 +20,27 @@ class ToggleControl extends LitElement {
     }
 
     ncrs-button::part(button) {
-      width: 24px;
+      width: 35px;
       height: 38px;
       box-sizing: border-box;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      border-radius: 9999px;
-      padding: 0.25rem;
+      border-radius: 4px;
+      padding: 0.5rem;
       text-align: center;
     }
+    
+    :host(:first-child) ncrs-button::part(button) {
+      border-bottom-left-radius: 0.5rem;
+      border-top-left-radius: 0.5rem;
+    }
+
+    :host(:last-child) ncrs-button::part(button) {
+      border-bottom-right-radius: 0.5rem;
+      border-top-right-radius: 0.5rem;
+    }
+
 
     ncrs-icon {
       width: 100%;
@@ -134,18 +145,20 @@ class OptionControlButton extends LitElement {
     }
 
     ncrs-button::part(button) {
-      width: 26px;
-      height: 34px;
+      width: 35px;
+      height: 38px;
       box-sizing: border-box;
-      padding: 0.25rem;
+      padding: 0.5rem;
     }
 
     :host(:first-child) ncrs-button::part(button) {
       border-bottom-left-radius: 0.5rem;
+      border-top-left-radius: 0.5rem;
     }
 
     :host(:last-child) ncrs-button::part(button) {
       border-bottom-right-radius: 0.5rem;
+      border-top-right-radius: 0.5rem;
     }
 
     ncrs-icon {

@@ -34,7 +34,7 @@ class ToolTab extends Tab {
         flex-direction: column;
         flex-grow: 1;
         flex-basis: 0;
-        background-color: #1A1A1A;
+        background-color: #0f172a;
         padding: 0.5rem;
       }
 
@@ -63,9 +63,9 @@ class ToolTab extends Tab {
         border-top-right-radius: 0.25rem;
         border-width: 0px;
         border-top-width: 2px;
-        border-color: #232428;
+        border-color: #0f172a;
         border-style: solid;
-        background-color: #232428;
+        background-color: #1e293b;
       }
 
       #palettes::part(button):hover {
@@ -74,19 +74,19 @@ class ToolTab extends Tab {
 
       #palettes::part(button selected),
       #palettes::part(button):active {
-        border-color: #313436;
+        border-color: #1e293b;
       }
 
       #palettes::part(button selected) {
-        background-color: #131315;
+        background-color: #020617;
       }
 
       #palettes::part(button):focus {
-        border-color: #494d50;
+        border-color: #020617;
       }
 
       #palettes::part(darkened) {
-        color: #aaaaaa;
+        color: #ffffff;
       }
 
       #palettes::part(tabs) {
@@ -95,7 +95,7 @@ class ToolTab extends Tab {
 
       #palettes::part(tab) {
         height: 112px;
-        background-color: #131315;
+        background-color: #020617;
       }
 
       #config {

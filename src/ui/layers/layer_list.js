@@ -8,7 +8,7 @@ class LayerList extends LitElement {
     :host {
       display: block;
       width: 5rem;
-      background-color: rgb(19, 19, 21);
+      background-color: #020617;
       box-sizing: border-box;
       padding: 0.25rem;
     }

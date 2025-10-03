@@ -10,11 +10,11 @@ class Layer extends LitElement {
       border-style: solid;
       border-width: 2px;
       border-radius: 4px;
-      border-color: #232428;
+      border-color: #0f172a;
     }
 
     :host([active=true]) {
-      border-color: #494c4e;
+      border-color: #334155;
     }
 
     #preview {

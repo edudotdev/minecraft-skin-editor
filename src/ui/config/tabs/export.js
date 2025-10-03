@@ -18,7 +18,7 @@ class ExportTab extends Tab {
         flex-direction: column;
         flex-basis: 0;
         padding: 0.5rem;
-        background-color: #1A1A1A;
+        background-color: #0f172a;
       }
 
       #buttons ncrs-button {
@@ -28,8 +28,33 @@ class ExportTab extends Tab {
       }
 
       #buttons ncrs-button::part(button) {
-        padding-top: 0.25rem;
-        padding-bottom: 0.25rem;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        border-radius: 8px;
+      }
+
+      #png-button::part(button) {
+        box-shadow: none;
+        background-color: #3730a3;
+        padding: 20px 0;
+        transition: background-color .3s ease;
+      }
+
+      #png-button::part(button):hover {
+        background-color: #4338ca;
+        color: white;
+      }
+
+      #ncrs-button::part(button) {
+        box-shadow: none;
+        background-color: #1e293b;
+        padding: 20px 0;
+        transition: background-color .3s ease;
+      }
+
+      #ncrs-button::part(button):hover {
+        background-color: #334155;
+        color: white;
       }
 
       #form {
@@ -38,7 +63,7 @@ class ExportTab extends Tab {
 
       hr {
         width: 100%;
-        border-color: #494C4E;
+        border-color: rgba(30, 41, 59, 0.4);
         margin-bottom: 0.75rem;
         box-sizing: border-box;
       }
@@ -56,10 +81,8 @@ class ExportTab extends Tab {
     return html`
       <div id="main">
         <div id="buttons">
-          <ncrs-button @click=${this.downloadPNG} title="Export current skin as a PNG image file.">Export Image (.png)</ncrs-button>
-          <ncrs-button @click=${this.downloadNCRS} title="Export current skin project, including layers.">Export Project (.ncrs)</ncrs-button>
-          <hr>
-          <ncrs-button @click=${this.showExportForm}>Share to Gallery</ncrs-button>
+          <ncrs-button id="png-button" @click=${this.downloadPNG} title="Export current skin as a PNG image file.">Export Skin (.png)</ncrs-button>
+          <ncrs-button id="ncrs-button" @click=${this.downloadNCRS} title="Export current skin project, including layers.">Export Project (.ncrs)</ncrs-button>
         </div>
         <div id="form"></div>
       </div>
@@ -96,7 +119,7 @@ class ExportTab extends Tab {
     const month = (date.getMonth() + 1).toString().padStart(2, "0");
     const year = date.getFullYear();
 
-    return `ncrs_skin_${year}${month}${day}_${hours}${minutes}`;
+    return `craftymania_skin_${year}${month}${day}_${hours}${minutes}`;
   }
 }
 

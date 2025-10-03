@@ -20,7 +20,7 @@ class ImportTab extends Tab {
         flex-direction: column;
         flex-basis: 0;
         padding: 0.5rem;
-        background-color: #1A1A1A;
+        background-color: #0f172a;
       }
 
       ncrs-button {
@@ -30,8 +30,33 @@ class ImportTab extends Tab {
       }
 
       ncrs-button::part(button) {
-        padding-top: 0.25rem;
-        padding-bottom: 0.25rem;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        border-radius: 8px;
+      }
+
+      #png-button::part(button) {
+        box-shadow: none;
+        background-color: #3730a3;
+        padding: 20px 0;
+        transition: background-color .3s ease;
+      }
+
+      #png-button::part(button):hover {
+        background-color: #4338ca;
+        color: white;
+      }
+
+      #ncrs-button::part(button) {
+        box-shadow: none;
+        background-color: #1e293b;
+        padding: 20px 0;
+        transition: background-color .3s ease;
+      }
+
+      #ncrs-button::part(button):hover {
+        background-color: #334155;
+        color: white;
       }
 
       ncrs-button ncrs-icon {
@@ -41,7 +66,7 @@ class ImportTab extends Tab {
 
       hr {
         width: 100%;
-        border-color: #494C4E;
+        border-color:rgba(30, 41, 59, 0.4);
         margin-bottom: 0.75rem;
         box-sizing: border-box;
       }
@@ -52,7 +77,7 @@ class ImportTab extends Tab {
         flex-grow: 1;
         box-sizing: border-box;
         color: white;
-        background-color: #131315;
+        background-color: #020617;
         border-style: solid;
         border-width: 0px;
         border-radius: 4px;
@@ -71,7 +96,7 @@ class ImportTab extends Tab {
         height: 0;
         border-left: var(--height) solid transparent;
         border-right: var(--height) solid transparent;
-        border-top: var(--height) solid #131315;
+        border-top: var(--height) solid #020617;
         position: absolute;
         z-index: 99;
         left: 50%;
@@ -137,15 +162,10 @@ class ImportTab extends Tab {
           ${this.referenceFileInput}
           ${this.minecraftImport}
           <hr>
-          <ncrs-button @click=${this.pngOpen} title="Import a skin .png file as a new layer.">Import Skin from File (.png)</ncrs-button>
-          <ncrs-button @click=${this.ncrsOpen} title="Import a .ncrs project file.">Import Project from File (.ncrs)</ncrs-button>
+          <ncrs-button id="png-button" @click=${this.pngOpen} title="Import a skin .png file as a new layer.">Import Skin from File (.png)</ncrs-button>
+          <ncrs-button id="ncrs-button" @click=${this.ncrsOpen} title="Import a .ncrs project file.">Import from File (.ncrs)</ncrs-button>
           <hr>
           <ncrs-button @click=${this.referenceImageOpen} title="Add a reference image.">Add Reference Image</ncrs-button>
-        </div>
-        <div id="browse">
-          <div id="quicksearch">
-            ${this.quicksearch}
-          </div>
         </div>
       </div>
     `
